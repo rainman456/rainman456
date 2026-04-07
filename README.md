@@ -1,10 +1,20 @@
 ## Hi there 👋
 
-I'm **Andre**, a mostly self-taught programmer , security researcher and systems enthusiast with a deep curiosity for how things work under the hood — from low-level bits and bytes to distributed systems.
+I'm **Andre**, a mostly self-taught programmer, security researcher, and systems enthusiast with a deep curiosity for how things work under the hood — from low-level bits and bytes to distributed systems.
 
- I spend most of my time exploring systems programming, reverse engineering, and building tools that help me (and others) understand complex systems better.
+### 📝 Technical Blog & Portfolio
+I recently launched my personal site where I publish technical deep-dives, dev logs, and research write-ups:
+* **Visit my blog:** [**derblogs.page.gd**](https://derblogs.page.gd/)
 
- Currently, I’m working on different projects and launching my personal blog mostly about those projects — expect technical deep-dives, dev logs, and research write-ups coming soon!
+### 🛠 What I’m Up To
+* **Systems Programming:** Exploring internals and building tools that demystify complex systems.
+* **Security Research:** Focusing on reverse engineering and understanding software at the binary level.
+* **Writing:** Documenting my project journey and sharing what I learn with the community.
 
- Feel free to reach out or connect with me on [X](https://x.com/DersonEfox) — I’m always open to chat, collaborate, or just geek about different topics
+### 📬 Connect With Me
+* **X (Twitter):** [@DersonEfox](https://x.com/DersonEfox)
+* **Portfolio:** [derblogs.page.gd](https://derblogs.page.gd/)
 
+---
+
+> I’m always open to chat, collaborate, or just geek out about low-level bits. Feel free to reach out!
