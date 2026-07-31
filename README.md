@@ -10,7 +10,6 @@ I'm **Andre**, a mostly self-taught programmer, security researcher, and systems
 
 ### 📬 Connect With Me
 * **X (Twitter):** [@DersonEfox](https://x.com/DersonEfox)
-* **Portfolio:** [derblogs.page.gd](https://derblogs.page.gd/)
 
 ---
 
