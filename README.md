@@ -13,4 +13,4 @@ I'm **Andre**, a mostly self-taught programmer, security researcher, and systems
 
 ---
 
-> I’m always open to chat, collaborate, or just geek out about low-level bits. Feel free to reach out!
+> I’m always open to chat, collaborate, or just geek out . Feel free to reach out!
